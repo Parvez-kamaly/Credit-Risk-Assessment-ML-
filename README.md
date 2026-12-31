@@ -10,26 +10,26 @@ Credit risk assessment is an important process in financial institutions. Identi
 
 This project implements a Machine Learning-based Credit Risk Assessment System that:
 
-1 Predicts the probability of loan default.
-2 Classifies applicants as Default or Non-Default.
-3 Uses a calibrated XGBoost classification model.
-4 Applies a decision threshold for classification.
-5 Provides a REST API using FastAPI.
-6 Provides an interactive web interface using Streamlit.
+- Predicts the probability of loan default.
+- Classifies applicants as Default or Non-Default.
+- Uses a calibrated XGBoost classification model.
+- Applies a decision threshold for classification.
+- Provides a REST API using FastAPI.
+- Provides an interactive web interface using Streamlit.
 
 **Note:** This system provides risk predictions only. It does not make actual loan approval or rejection decisions.
 
 ## Key Features
 
-1 XGBoost-based binary classification.
-2 Data preprocessing integrated into the ML pipeline.
-3 Probability calibration.
-4 Optimized classification threshold.
-5 Input validation using Pydantic.
-6 REST API development with FastAPI.
-7 Interactive frontend with Streamlit.
-8 API integration using Python Requests.
-9 Prediction probability and risk classification display.
+- XGBoost-based binary classification.
+- Data preprocessing integrated into the ML pipeline.
+- Probability calibration.
+- Optimized classification threshold.
+- Input validation using Pydantic.
+- REST API development with FastAPI.
+- Interactive frontend with Streamlit.
+- API integration using Python Requests.
+- Prediction probability and risk classification display.
 
 ## Machine Learning Workflow
 
@@ -65,19 +65,19 @@ The trained model uses a preprocessing pipeline that handles numerical and categ
 ### Input Features
 
 **Numerical Features**
-1 `person_age`
-2 `person_income`
-3 `person_emp_length`
-4 `loan_amnt`
-5 `loan_int_rate`
-6 `loan_percent_income`
-7 `cb_person_cred_hist_length`
+- `person_age`
+- `person_income`
+- `person_emp_length`
+- `loan_amnt`
+- `loan_int_rate`
+- `loan_percent_income`
+- `cb_person_cred_hist_length`
 
 **Categorical Features**
-1 `person_home_ownership`
-2 `loan_intent`
-3 `loan_grade`
-4 `cb_person_default_on_file`
+- `person_home_ownership`
+- `loan_intent`
+- `loan_grade`
+- `cb_person_default_on_file`
 
 ### Model Prediction
 
@@ -237,18 +237,24 @@ These artifacts are loaded by the backend during application startup.
 
 ## Future Improvements
 
-1 Docker containerization.
-2 CI/CD automation using GitHub Actions.
-3 Deployment to a cloud platform.
-4 MLflow experiment tracking.
-5 Model monitoring and performance tracking.
-6 Automated model retraining pipeline.
+- Docker containerization.
+- CI/CD automation using GitHub Actions.
+- Deployment to a cloud platform.
+- MLflow experiment tracking.
+- Model monitoring and performance tracking.
+- Automated model retraining pipeline.
 
 ## Author
 
 **Parvez Kamaly**
 
 Electrical and Electronic Engineering Graduate | Aspiring Machine Learning Engineer
+
+GitHub: [Parvez-kamaly](https://github.com/Parvez-kamaly)
+
+---
+
+*This project was developed as an end-to-end Machine Learning portfolio project, covering model development, API integration, and interactive application development.*
 
 GitHub: [Parvez-kamaly](https://github.com/Parvez-kamaly)
 
