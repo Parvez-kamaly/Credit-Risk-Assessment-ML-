@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
+
+# Testing and Logs
+.pytest_cache/
+*.log
+
+# IDE
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
